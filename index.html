@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>농협 강제 이주 반대 의견 쓰기</title>
+<meta name="claude:search" content="농협중앙회 본사 강제 이전에 반대하는 의견서를 만들어 주는 한 장짜리 작성 도구. 제출처와 내 입장, 하고 싶은 말을 고르고 내 이야기를 적으면 국회 입법예고 의견이나 국민신문고 민원용 제목과 본문이 나온다. 초록 바탕에 노란 강조색, 복사 버튼과 제출 방법 안내가 있다. 민원 작성기, 의견서 생성기.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f5ee,#0e1a13);--card:light-dark(#ffffff,#15261c);--ink:light-dark(#14211a,#eef2ec);--sub:light-dark(#4d5c53,#a9b8ad);
+--line:light-dark(#d9ddd2,#2a3d31);--g:#1d5b38;--g2:light-dark(#e3efe6,#1c3325);--y:#ffd23f;--r:#c8372d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+header{background:var(--g);color:#fff;padding:36px 18px 30px}
+header div,main,footer{max-width:760px;margin:0 auto}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.1;margin:0 0 12px;font-weight:900;letter-spacing:-.02em}
+h1 span{color:var(--y)}
+header p{margin:0 0 6px;font-size:17px;opacity:.95}
+.note{font-size:13.5px;opacity:.85;margin-top:14px;border-top:1px solid rgba(255,255,255,.25);padding-top:12px}
+main{padding:18px 14px 40px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:14px 0}
+h2{font-size:19px;margin:0 0 4px;font-weight:900}
+h2 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font-size:15px;margin-right:8px;vertical-align:2px}
+.hint{color:var(--sub);font-size:14px;margin:0 0 12px}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+label.o{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;min-height:44px}
+label.o:has(input:checked){border-color:var(--g);background:var(--g2)}
+label.o input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--g);flex:none}
+label.o small{display:block;color:var(--sub);font-size:13.5px;line-height:1.45}
+textarea,select{width:100%;font:16px/1.55 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px}
+textarea{min-height:130px;resize:vertical}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.count{font-size:13px;color:var(--sub);text-align:right;margin-top:4px}
+button{font:700 16px/1 inherit;font-family:inherit;min-height:48px;padding:0 18px;border-radius:10px;border:0;cursor:pointer}
+.big{width:100%;background:var(--y);color:#1a1a1a;font-size:18px;min-height:56px}
+.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.solid{background:var(--g);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#out{display:none;border:2px solid var(--g)}
+#out.on{display:block}
+.box{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15.5px;line-height:1.75}
+.lab{font-weight:700;font-size:14px;color:var(--sub);margin:14px 0 6px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.warn{background:light-dark(#fff6d6,#2e2810);border:1px solid light-dark(#efd77d,#5a4d1c);border-radius:10px;padding:12px 14px;font-size:14.5px;margin-top:12px}
+ol.steps{margin:8px 0 0;padding-left:22px}ol.steps li{margin:4px 0}
+ul.tips{margin:0;padding-left:20px}ul.tips li{margin:6px 0}
+.refs a{display:block;padding:6px 0;border-bottom:1px solid var(--line);font-size:14.5px;text-decoration:none}
+.refs a span{color:var(--sub);font-size:13px}
+footer{padding:0 16px 40px;color:var(--sub);font-size:13px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--g);color:#fff;padding:12px 18px;border-radius:30px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>농협 <span>강제 이주</span><br>반대 의견 쓰기</h1>
+<p>고르고, 내 이야기 한 줄 적으면 의견서가 나옵니다.</p>
+<p>국회 입법예고 의견 · 국민신문고 민원 둘 다 됩니다.</p>
+<p class="note">농협 조합원(직원)이 자발적으로 만든 페이지입니다. 농협중앙회나 노동조합의 공식 서비스가 아닙니다. 적은 내용은 이 기기 안에서만 쓰이고 어디로도 보내지지 않습니다.</p>
+</div></header>
+
+<main>
+<form id="f" autocomplete="off">
+
+<section>
+<h2><b>1</b>어디에 낼까요?</h2>
+<p class="hint">농협 이전은 농협법 114조를 고쳐야 가능합니다. 그래서 국회 입법예고 의견이 가장 직접적입니다.</p>
+<div class="opts">
+<label class="o"><input type="radio" name="target" id="t-pal" value="pal" checked><span>국회 입법예고 의견 <small>농협중앙회 소재지를 바꾸는 농협법 개정안에 반대 의견 등록 (추천)</small></span></label>
+<label class="o"><input type="radio" name="target" id="t-ep" value="ep"><span>국민신문고 민원 <small>국토교통부·지방시대위원회·농림축산식품부에 이전 대상 제외 요구</small></span></label>
+</div>
+</section>
+
+<section>
+<h2><b>2</b>나는 누구인가요?</h2>
+<p class="hint">내 입장이 드러나야 같은 글로 묶이지 않습니다.</p>
+<div class="opts two" id="roles"></div>
+</section>
+
+<section>
+<h2><b>3</b>가장 하고 싶은 말</h2>
+<p class="hint">2~4개를 고르세요. 많이 고를수록 글이 길어집니다.</p>
+<div class="opts" id="themes"></div>
+</section>
+
+<section>
+<h2><b>4</b>내 이야기 (꼭 한 줄 이상)</h2>
+<p class="hint">같은 문구가 여러 번 들어가면 한꺼번에 묶어 처리될 수 있습니다. 내 사정 한두 문장이 글을 살립니다.</p>
+<textarea id="story" maxlength="600" placeholder="예) 맞벌이라 아내 직장이 서울에 있고, 아이가 내년에 중학교에 갑니다. 본사가 옮겨지면 가족이 떨어져 살아야 합니다."></textarea>
+<div class="count"><span id="cnt">0</span> / 600자</div>
+</section>
+
+<section>
+<h2><b>5</b>요구할 것</h2>
+<div class="opts" id="demands"></div>
+</section>
+
+<section>
+<h2><b>6</b>글 분위기와 길이</h2>
+<div class="opts two">
+<label class="o"><input type="radio" name="tone" id="tone-p" value="p" checked><span>정중하게</span></label>
+<label class="o"><input type="radio" name="tone" id="tone-f" value="f"><span>단호하게</span></label>
+<label class="o"><input type="radio" name="len" id="len-s" value="s"><span>짧게 <small>핵심 2가지만</small></span></label>
+<label class="o"><input type="radio" name="len" id="len-n" value="n" checked><span>보통 <small>고른 것 모두</small></span></label>
+</div>
+</section>
+
+<button type="submit" class="big">의견서 만들기</button>
+</form>
+
+<section id="out" aria-live="polite">
+<h2>완성된 의견서</h2>
+<p class="hint">그대로 내도 되고, 고쳐서 내도 됩니다.</p>
+<div class="lab">제목 <button type="button" class="ghost" data-copy="ttl">제목 복사</button></div>
+<div class="box" id="ttl"></div>
+<div class="lab">내용 <button type="button" class="ghost" data-copy="body">내용 복사</button></div>
+<div class="box" id="body"></div>
+<div class="row">
+<button type="button" class="solid" id="again">다른 표현으로 다시 쓰기</button>
+<button type="button" class="ghost" id="edit">처음으로</button>
+</div>
+<div id="how"></div>
+</section>
+
+<section>
+<h2>내기 전에 꼭 보세요</h2>
+<ul class="tips">
+<li>같은 기관에 같은 내용을 여러 번 내지 마세요. 세 번 이상 되풀이하면 반복민원으로 처리되어 답을 받지 못할 수 있습니다.</li>
+<li>이전 비용 2천억~2조 원은 노조·농업인 단체의 <b>추산</b>입니다. 확정된 금액처럼 쓰지 마세요.</li>
+<li>욕설, 특정 지역·정당·개인 비난은 빼 주세요. 의견 전체가 무시당할 빌미가 됩니다.</li>
+<li>회사 PC와 업무 시간 말고, 개인 휴대폰으로 내 시간에 내 주세요.</li>
+<li>주민번호·계좌번호 같은 개인정보는 본문에 쓰지 마세요.</li>
+</ul>
+</section>
+
+<section class="refs">
+<h2>근거 자료</h2>
+<p class="hint">2027년 1월 1일 기준. 이후 법안 상황이 바뀌었을 수 있습니다.</p>
+<a href="https://www.tapain.com/news/article.html?no=18257">강경숙 의원, 농협중앙회 주사무소 전북 이전 농협법 개정안 발의 <span>· 타파인, 2026.12.28</span></a>
+<a href="https://www.jjan.kr/article/20261227500408">농협 소재지 관련 농협법 개정안 5건 국회 계류 <span>· 전북일보, 2026.12.27</span></a>
+<a href="https://www.fnnews.com/news/202612231336330359">정부 출자금 0원인데 지방이전…상호금융 반발 <span>· 파이낸셜뉴스(뉴스1), 2026.12.23</span></a>
+<a href="https://www.ngonews.kr/news/articleView.html?idxno=246968">전국 1,104개 농협 조합장 명의 이전 제외 촉구 성명 <span>· 한국NGO신문, 2026.12.24</span></a>
+<a href="https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450320.html">농협동인회·한농연 반대 성명 <span>· 뉴데일리, 2026.12.24</span></a>
+<a href="https://www.nongmin.com/article/20261229500202">윤준병 의원, 지주·자회사까지 동반 이전 추진 <span>· 농민신문, 2026.12.29</span></a>
+<a href="https://pal.assembly.go.kr">국회입법예고 <span>· pal.assembly.go.kr</span></a>
+<a href="https://www.epeople.go.kr">국민신문고 <span>· epeople.go.kr · 문의 국번 없이 110</span></a>
+</section>
+</main>
+<footer><div>조합원이 만든 비공식 페이지 · 입력 내용은 이 브라우저에만 임시 저장됩니다.</div></footer>
+<div class="toast" id="toast">복사했습니다</div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+
+const ROLES=[
+ {id:'staff',t:'농협 직원',s:['저는 농협에서 일하는 직원입니다.','농협중앙회와 계열사에서 일하고 있는 직원입니다.','농협에서 농업인을 위해 일해 온 직원입니다.']},
+ {id:'family',t:'직원 가족',s:['저는 농협 직원의 가족입니다.','가족이 농협에서 일하고 있는 사람입니다.']},
+ {id:'farmer',t:'조합원(농업인)',s:['저는 지역 농협 조합원으로 농사를 짓고 있는 농업인입니다.','농협에 출자한 조합원이자 농사짓는 사람입니다.']},
+ {id:'leader',t:'조합장·임원',s:['저는 지역 농·축협에서 조합장(임원)으로 일하고 있습니다.','회원 농·축협의 임원으로 조합을 꾸려 가고 있습니다.']},
+ {id:'citizen',t:'일반 국민',s:['저는 농협을 이용하는 국민입니다.','농협 조합원은 아니지만 이 문제를 지켜보는 국민입니다.']}
+];
+
+const THEMES=[
+ {id:'private',t:'농협은 공공기관이 아니다',d:'정부 출자 0원, 농업인이 출자한 민간 협동조합',s:[
+  '농협중앙회는 공공기관의 운영에 관한 법률상 공공기관이 아닙니다. 전국 농·축협과 농업인이 출자해 세운 민간 협동조합이며, 정부 출자금은 한 푼도 없습니다.',
+  '농협은 정부가 세운 기관이 아니라 농업인이 돈을 모아 만든 협동조합입니다. 정부 지분이 전혀 없는 조직의 본사 위치를 정부와 국회가 정하는 것은 맞지 않습니다.',
+  '정부 출자가 0원인 민간 협동조합을 “공공기관 지방이전” 명단에 올린 것부터가 잘못입니다. 농협의 주인은 정부가 아니라 조합원입니다.']},
+ {id:'const',t:'헌법이 보장한 자율성',d:'헌법 123조 5항, 농협법 9조',s:[
+  '헌법 제123조 제5항은 국가가 농어민 자조조직의 자율적 활동과 발전을 보장하도록 정하고 있고, 농협법 제9조도 국가와 공공단체가 조합과 중앙회의 자율성을 침해하지 못하게 하고 있습니다.',
+  '본사를 어디에 둘지는 협동조합이 스스로 정할 일입니다. 헌법 제123조가 보장한 자조조직의 자율성을 법 개정으로 꺾어서는 안 됩니다.']},
+ {id:'cost',t:'이전 비용은 농업인 몫',d:'청사·전산 이전 비용을 농협이 떠안음',s:[
+  '이전 비용은 정부가 아니라 농협이 스스로 부담해야 합니다. 노조와 농업인 단체는 청사 신축에만 2천억 원 이상, 전산까지 옮기면 그보다 훨씬 많은 돈이 들 수 있다고 추산합니다. 그 돈은 원래 농업인 지원에 쓰였을 돈입니다.',
+  '본사를 옮기는 데 드는 수천억 원(노조·농업인 단체 추산)은 농업인을 위해 쓰여야 할 돈입니다. 영농비 부담이 커지는 지금, 그 돈이 건물과 이사에 쓰여서는 안 됩니다.']},
+ {id:'consult',t:'주인에게 묻지 않았다',d:'조합장 1,104명 성명, 농업인 단체 반대',s:[
+  '정작 주인인 농업인과 조합원에게는 아무것도 묻지 않았습니다. 지난 11월 농협 대의원회에서는 전국 1,104개 농·축협 조합장 명의로 이전 대상에서 빼 달라는 공동성명까지 나왔습니다.',
+  '한국후계농업경영인중앙연합회 등 농업인 단체와 농협 퇴직자 모임도 잇따라 반대 성명을 냈습니다. 당사자가 반대하는 이전을 밀어붙여서는 안 됩니다.']},
+ {id:'national',t:'전국 조직을 한 지역에',d:'지역 나눠주기, 농업인 사이 갈등',s:[
+  '농협중앙회는 어느 한 지역의 기관이 아니라 전국 농업인이 함께 세운 전국 조직입니다. 특정 지역에 배정하듯 옮기면 지역 간 갈등만 커집니다.',
+  '여러 지자체가 유치 경쟁을 벌였던 만큼, 전국 조직을 한 지역에 떼어 주는 결정은 농업인 사이의 갈등을 낳을 수 있습니다.']},
+ {id:'life',t:'직원과 가족의 삶',d:'집, 아이 학교, 배우자 직장, 부모 돌봄',s:[
+  '본사 이전은 일터만 옮기는 일이 아닙니다. 사는 집, 아이 학교, 배우자의 직장, 부모님 돌봄까지 한꺼번에 흔듭니다.',
+  '많은 직원과 가족이 삶의 터전을 옮겨야 하는데도, 농협 노조는 정부로부터 협의 요청 한 번 받지 못했다고 밝혔습니다.']},
+ {id:'split',t:'중앙회·계열사가 갈라진다',d:'업무 연계 약화, 이전 범위도 미정',s:[
+  '정부는 중앙회 본체만 옮기고 금융지주와 은행은 남긴다고 했습니다. 중앙회와 지주·계열사가 떨어지면 맞물려 돌아가던 업무가 약해지고, 그 피해는 농업인에게 돌아갑니다.',
+  '한편에서는 지주와 자회사 54곳까지 함께 옮기자는 주장도 나옵니다. 이전 범위조차 정해지지 않았는데 법부터 바꾸는 것은 순서가 거꾸로입니다.']},
+ {id:'proc',t:'정관·대의원회 절차 무시',d:'농협법 114조, 정관 변경은 대의원회 의결',s:[
+  '현행 농협법 제114조와 중앙회 정관은 주된 사무소를 서울에 두도록 정하고 있습니다. 정관을 바꾸려면 대의원회 의결이 필요한데, 이번 결정은 이 절차를 건너뛰었습니다.',
+  '법으로 소재지를 못 박는 것은 조합원이 정관으로 스스로 정할 권리를 국회가 대신 빼앗는 일입니다.']}
+];
+
+const DEMANDS=[
+ {id:'reject',t:'농협 소재지를 바꾸는 농협법 개정안 폐기',s:{pal:['이 개정안을 폐기해 주십시오.','이 개정안에 반대하며, 상임위원회에서 통과시키지 말아 주십시오.'],ep:['농협중앙회 소재지를 바꾸는 농협법 개정을 추진하지 말아 주십시오.']},on:1},
+ {id:'exclude',t:'농협중앙회를 이전 대상에서 제외',s:{pal:['정부도 농협중앙회를 이전 대상에서 빼야 합니다.'],ep:['농협중앙회를 제2차 공공기관 지방이전 대상에서 제외해 주십시오.','농협중앙회 이전 계획을 철회해 주십시오.']},on:1},
+ {id:'disclose',t:'선정 기준·평가 자료·회의록 공개',s:{pal:['이전 대상 선정 기준과 평가 자료를 먼저 공개해야 합니다.'],ep:['민간 협동조합을 이전 대상에 넣은 선정 기준과 평가 자료, 회의록을 공개해 주십시오.']}},
+ {id:'costplan',t:'이전 비용 추계와 부담 주체 공개',s:{pal:['이전 비용을 누가 얼마나 부담하는지부터 밝혀야 합니다.'],ep:['이전 비용을 누가 얼마나 부담하는지 추계와 재원 계획을 공개해 주십시오.']}},
+ {id:'hear',t:'농업인·조합원·직원 의견 수렴 절차',s:{pal:['농업인·조합원·직원의 의견을 듣는 공식 절차 없이 심사를 진행하지 말아 주십시오.'],ep:['결정 전에 농업인·조합원·직원의 의견을 듣는 공식 절차를 마련해 주십시오.']}}
+];
+
+const OPEN={
+ pal:{p:['농협중앙회의 주된 사무소를 서울에서 다른 지역으로 옮기는 농업협동조합법 일부개정법률안에 반대합니다.','농협중앙회 소재지를 바꾸는 농업협동조합법 개정안에 반대 의견을 냅니다.'],
+      f:['농협중앙회 본사를 법으로 옮기는 농업협동조합법 개정안에 분명히 반대합니다.','농협중앙회 강제 이전 법안에 강력히 반대합니다.']},
+ ep:{p:['정부가 발표한 제2차 공공기관 지방이전 계획에 농협중앙회가 포함된 데 대해 의견을 드립니다.','농협중앙회를 제2차 공공기관 지방이전 대상에 넣은 결정을 다시 검토해 주시기 바랍니다.'],
+     f:['민간 협동조합인 농협중앙회를 공공기관 지방이전 대상에 넣은 결정에 반대합니다.','농협중앙회 강제 이전 결정의 철회를 요구합니다.']}
+};
+const STORY=['제 사정을 말씀드리겠습니다.','제 이야기를 덧붙입니다.','저에게 이 문제는 이렇습니다.'];
+const ASK={p:['아래 사항을 요청드립니다.','다음을 요청합니다.'],f:['다음을 요구합니다.','분명히 요구합니다.']};
+const QS=['민간 협동조합을 공공기관 지방이전 대상에 넣은 법적 근거는 무엇입니까?','이전 비용은 누가 부담하며, 농업인 지원사업에 미칠 영향은 검토했습니까?','이전 결정 전에 농업인·조합원의 의견을 어떤 절차로 들었습니까?'];
+const CLOSE={p:['농업인이 세운 협동조합의 일은 농업인이 정할 수 있도록 살펴 주시기 바랍니다.','신중한 검토를 부탁드립니다.','농협의 주인인 조합원의 목소리를 들어 주시기 바랍니다.'],
+             f:['농협의 주인은 조합원입니다. 주인의 동의 없는 이전은 받아들일 수 없습니다.','협동조합의 자율성을 지켜 주십시오.']};
+const TITLE={pal:['농협중앙회 소재지 변경 농업협동조합법 개정안에 반대합니다','농협중앙회 강제 이전 법안 반대','민간 협동조합 본사를 법으로 옮기는 것에 반대합니다','농협의 주인은 조합원입니다 – 개정안 반대'],
+             ep:['농협중앙회를 공공기관 지방이전 대상에서 제외해 주십시오','민간 협동조합 농협중앙회 강제 이전 철회 요청','농협중앙회 지방이전 결정 재검토 요청','정부 출자 0원 농협중앙회, 이전 대상 제외 요청']};
+
+const opt=(type,name,id,t,d,on)=>`<label class="o"><input type="${type}" name="${name}" id="${id}" value="${id.split('-')[1]}"${on?' checked':''}><span>${t}${d?`<small>${d}</small>`:''}</span></label>`;
+$('roles').innerHTML=ROLES.map((r,i)=>opt('radio','role','r-'+r.id,r.t,'',i===0)).join('');
+$('themes').innerHTML=THEMES.map((x,i)=>opt('checkbox','theme','th-'+x.id,x.t,x.d,i<3)).join('');
+$('demands').innerHTML=DEMANDS.map(x=>opt('checkbox','demand','dm-'+x.id,x.t,'',x.on)).join('');
+
+const f=$('f'),KEY='nh-opinion-v1';
+const val=n=>(f.querySelector(`input[name=${n}]:checked`)||{}).value;
+const vals=n=>[...f.querySelectorAll(`input[name=${n}]:checked`)].map(e=>e.value);
+
+function save(){try{const d={};f.querySelectorAll('input,textarea').forEach(e=>d[e.id]=/radio|checkbox/.test(e.type)?e.checked:e.value);localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return;Object.entries(d).forEach(([k,v])=>{const e=$(k);if(!e)return;if(/radio|checkbox/.test(e.type))e.checked=v;else e.value=v})}catch(e){}}
+load();
+const cnt=()=>$('cnt').textContent=$('story').value.length;cnt();
+f.addEventListener('input',()=>{cnt();save()});
+
+function build(){
+ const tg=val('target')||'pal',tone=val('tone')||'p',len=val('len')||'n';
+ const role=ROLES.find(r=>r.id===val('role'))||ROLES[0];
+ let th=THEMES.filter(x=>vals('theme').includes(x.id));
+ if(!th.length)th=THEMES.slice(0,2);
+ if(len==='s')th=th.slice(0,2);else th=th.slice(0,4);
+ const dm=DEMANDS.filter(x=>vals('demand').includes(x.id));
+ const story=$('story').value.trim();
+ const p=[];
+ p.push(pick(role.s)+' '+pick(OPEN[tg][tone]));
+ if(tg==='pal'&&len==='n')p.push('최근 발의된 개정안 가운데에는 공포 뒤 지체 없이 이전 절차에 들어가도록 한 안도 있어, 조합원이 의견을 낼 시간조차 없습니다.');
+ th.forEach((x,i)=>p.push((th.length>1&&len==='n'?['첫째, ','둘째, ','셋째, ','넷째, '][i]:'')+pick(x.s)));
+ if(story)p.push(pick(STORY)+' '+story);
+ if(dm.length){const lines=dm.map((x,i)=>`${i+1}. ${pick(x.s[tg])}`);p.push(pick(ASK[tone])+'\n'+lines.join('\n'))}
+ if(tg==='ep'&&len==='n')p.push('아래 질문에 답변을 부탁드립니다.\n'+QS.slice(0,2).map((q,i)=>`- ${q}`).join('\n'));
+ p.push(pick(CLOSE[tone]));
+ $('ttl').textContent=pick(TITLE[tg]);
+ $('body').textContent=p.join('\n\n');
+ $('how').innerHTML=tg==='pal'?`
+ <div class="warn"><b>국회 입법예고에 내는 방법</b>
+ <ol class="steps"><li><a href="https://pal.assembly.go.kr">국회입법예고(pal.assembly.go.kr)</a> 접속 후 로그인(본인인증)</li>
+ <li>검색창에 <b>농업협동조합법</b> 입력 → <b>진행 중</b>인 입법예고에서 중앙회 주된 사무소를 바꾸는 법안을 엽니다</li>
+ <li><b>의견등록</b>을 누르고 위 제목과 내용을 붙여 넣습니다 (찬반 선택이 있으면 반대)</li></ol>
+ 입법예고 기간이 끝난 법안에는 의견을 낼 수 없습니다. 기간은 법안 화면에서 확인하세요. 글자 수 제한에 걸리면 '짧게'로 다시 만드세요.</div>`:`
+ <div class="warn"><b>국민신문고에 내는 방법</b>
+ <ol class="steps"><li><a href="https://www.epeople.go.kr">국민신문고(epeople.go.kr)</a> 접속 → 민원 → 일반민원 → 민원신청</li>
+ <li>본인 확인 후 제목과 내용을 붙여 넣습니다</li>
+ <li>처리기관: <b>국토교통부</b>(공공기관 지방이전 담당), <b>지방시대위원회</b>, <b>농림축산식품부</b> 중에서 고릅니다</li>
+ <li>신청번호를 저장해 두면 답변을 확인할 수 있습니다 (문의: 국번 없이 110)</li></ol>
+ 같은 내용을 여러 기관에 한꺼번에 내기보다, 기관마다 요구를 조금씩 바꿔 내는 편이 좋습니다.</div>`;
+ $('out').classList.add('on');
+}
+f.addEventListener('submit',e=>{e.preventDefault();build();$('out').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+$('again').addEventListener('click',build);
+$('edit').addEventListener('click',()=>window.scrollTo(0,0));
+
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400)};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const txt=$(b.dataset.copy).textContent;
+ try{await navigator.clipboard.writeText(txt);toast('복사했습니다')}
+ catch(e){const r=document.createRange();r.selectNodeContents($(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('선택됨 – 길게 눌러 복사하세요')}
+}));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
